@@ -17,4 +17,9 @@ return [
 			'countries/' => "$path/vendor/npm-asset/svg-country-flags/svg/",
 		],
 	],
+	'view_extensions' => [
+		'theme_sandbox/forms' => [
+			'theme_sandbox/forms/countries' => [],
+		],
+	],
 ];
