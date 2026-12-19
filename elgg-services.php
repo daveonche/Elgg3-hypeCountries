@@ -1,5 +1,5 @@
 <?php
 
 return [
-	'countries' => \DI\object(\hypeJunction\Countries::class),
+	'countries' => \DI\create(\hypeJunction\Countries::class),
 ];
